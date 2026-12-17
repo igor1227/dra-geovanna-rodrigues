@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --vinho-profundo: #5E1622;
+    --vinho-vivo: #7A1F2B;
+    --dourado: #B9974F;
+    --bege-claro: #FDFBF7;
+    --jaleco-black: #171515;
+    --cinza-quente: #6B6257;
+  }
+
+  body {
+    background-color: var(--bege-claro);
+    color: var(--jaleco-black);
+    font-family: 'Karla', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-marcellus {
+    font-family: 'Marcellus', serif;
+  }
+}
+
+
